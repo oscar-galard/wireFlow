@@ -1,0 +1,6 @@
+langchain-deepseek
+langchain-core
+jinja2
+python-dotenv
+PyYAML
+pydantic

@@ -1,0 +1,17 @@
+<!-- Hero Section -->
+<section
+  class="min-h-screen bg-cover bg-center bg-no-repeat relative flex items-center justify-center text-center {{ hero.text_color }} -mt-20"
+  style="background-image: url('{{ hero.bg_image }}');">
+  <div class="absolute inset-0 {{ hero.bg_overlay_color }}"></div>
+  <div class="relative z-10 p-8">
+    <h2 class="text-6xl font-extrabold mb-4">
+      {{ hero_title }}
+    </h2>
+    <p class="text-xl mb-8 max-w-2xl mx-auto">
+      {{ hero_paragraph }}
+    </p>
+    <a href="#" class="inline-block px-10 py-4 {{ hero.cta_bg_color }} {{ hero.cta_text_color }} rounded-lg font-semibold hover:opacity-90 transition-opacity">
+      {{ hero_cta_text }}
+    </a>
+  </div>
+</section>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ title }}</title>
+    <link href="./style.css" rel="stylesheet">
+  </head>
+  <body class="bg-gray-50 text-gray-800 pt-20">
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 {{ nav_bg_color }} py-4 shadow-md bg-white/80 backdrop-blur-sm">
+      <nav class="max-w-6xl mx-auto px-8 flex justify-between items-center">
+        <h1 class="{{ nav_text_color }} text-xl font-bold">{{ logo_text }}</h1>
+        <ul class="flex space-x-8 list-none">
+          <li><a href="#home" class="{{ nav_text_color }} hover:text-green-500 transition-colors">Home</a></li>
+          <li><a href="#services" class="{{ nav_text_color }} hover:text-green-500 transition-colors">Services</a></li>
+          <li><a href="#projects" class="{{ nav_text_color }} hover:text-green-500 transition-colors">Projects</a></li>
+          <li><a href="#about" class="{{ nav_text_color }} hover:text-green-500 transition-colors">About</a></li>
+          <li><a href="#contact" class="{{ nav_text_color }} hover:text-green-500 transition-colors">Contact</a></li>
+        </ul>
+        <a href="#contact" class="text-white bg-green-500 px-4 py-2 rounded hover:bg-green-600 transition-colors">{{ contact_text }}</a>
+      </nav>
+    </header>
+
+    <!-- HERO_SECTION_PLACEHOLDER -->
+
+    <!-- Dynamic Sections -->
+    <section id="problem-amplification" class="py-20">
+      <div class="max-w-4xl mx-auto px-8 text-center">
+        <h3 class="text-4xl font-bold text-gray-900 mb-6">{{ section_1_title }}</h3>
+        <p class="text-lg leading-relaxed text-gray-600">{{ section_1_paragraph }}</p>
+      </div>
+    </section>
+    <section id="result-demonstration" class="py-20 bg-white">
+      <div class="max-w-4xl mx-auto px-8 text-center">
+        <h3 class="text-4xl font-bold text-gray-900 mb-6">{{ section_2_title }}</h3>
+        <p class="text-lg leading-relaxed text-gray-600">{{ section_2_paragraph }}</p>
+      </div>
+    </section>
+    <section id="object-removal" class="py-20">
+      <div class="max-w-4xl mx-auto px-8 text-center">
+        <h3 class="text-4xl font-bold text-gray-900 mb-6">{{ section_3_title }}</h3>
+        <p class="text-lg leading-relaxed text-gray-600">{{ section_3_paragraph }}</p>
+      </div>
+    </section>
+    <section id="proof-stacking" class="py-20 bg-white">
+      <div class="max-w-4xl mx-auto px-8 text-center">
+        <h3 class="text-4xl font-bold text-gray-900 mb-6">{{ section_4_title }}</h3>
+        <p class="text-lg leading-relaxed text-gray-600">{{ section_4_paragraph }}</p>
+      </div>
+    </section>
+    <section id="simple-next-step" class="py-20">
+      <div class="max-w-4xl mx-auto px-8 text-center">
+        <h3 class="text-4xl font-bold text-gray-900 mb-6">{{ section_5_title }}</h3>
+        <p class="text-lg leading-relaxed text-gray-600">{{ section_5_paragraph }}</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="{{ footer_bg_color }} {{ footer_text_color }} text-center py-6">
+      <p>© 2025. {{ footer_text }}</p>
+    </footer>
+  </body>
+</html>

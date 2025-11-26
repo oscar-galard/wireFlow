@@ -1,0 +1,16 @@
+{
+  "name": "wireflow",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build-css": "npx tailwindcss -i ./generated/tailwind_input.css -o ./generated/style.css",
+    "watch-css": "npx tailwindcss -i ./generated/tailwind_input.css -o ./generated/style.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "tailwindcss": "^3.0.0"
+  }
+}
